@@ -1,5 +1,5 @@
 {
-  "name": "kratos-mcp",
+  "name": "@iflow-mcp/ceorkm_kratos_mcp",
   "version": "4.0.0",
   "description": "Ultra-Lean Memory System for AI Coding Tools - MCP server with 64% smaller context footprint",
   "main": "dist/index.js",
